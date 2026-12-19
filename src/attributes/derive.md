@@ -74,7 +74,7 @@ r[attributes.derive.automatically_derived]
 ## The `automatically_derived` attribute
 
 r[attributes.derive.automatically_derived.intro]
-The *`automatically_derived` [attribute][attributes]* is used to annotate an [implementation] to indicate that it was automatically created by a [derive macro]. It has no direct effect, but it may be used by tools and diagnostic lints to detect these automatically generated implementations.
+The *`automatically_derived` [attribute][attributes]* is used to annotate a [trait implementation] to indicate that it was automatically created by a [derive macro]. It has no direct effect, but it may be used by tools and diagnostic lints to detect these automatically generated implementations.
 
 > [!EXAMPLE]
 > Given [`#[derive(Clone)]`][macro@Clone] on `struct Example`, the [derive macro] may produce:
@@ -94,7 +94,7 @@ r[attributes.derive.automatically_derived.syntax]
 The `automatically_derived` attribute uses the [MetaWord] syntax.
 
 r[attributes.derive.automatically_derived.allowed-positions]
-The `automatically_derived` attribute may only be applied to an [implementation].
+The `automatically_derived` attribute may only be applied to a [trait implementation].
 
 > [!NOTE]
 > `rustc` ignores use in other positions but lints against it. This may become an error in the future.
@@ -112,5 +112,6 @@ The `automatically_derived` attribute has no behavior.
 [derive macro]: macro.proc.derive
 [derive macros]: macro.proc.derive
 [implementation]: ../items/implementations.md
+[trait implementation]: items.impl.trait
 [items]: ../items.md
 [procedural macros]: macro.proc.derive
